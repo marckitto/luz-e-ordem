@@ -175,7 +175,7 @@ async function sai(){try{await sb.auth.signOut({scope:'local'})}catch{}S=zero();
 async function abre(){const c=/^#convite=([0-9a-f]{40})$/.exec(location.hash);if(c)return telaConvite(c[1]);
  const{data:{session}}=await sb.auth.getSession();if(!session)return telaLogin();
  try{const a=await sb.auth.mfa.getAuthenticatorAssuranceLevel();if(a.error)throw a.error;if(a.data.nextLevel==='aal2'&&a.data.currentLevel!=='aal2'){const l=await sb.auth.mfa.listFactors();if(l.error)throw l.error;return telaCodigo(l.data.totp[0].id)}
-  await carrega();S.mfa=a.data.currentLevel==='aal2';if(S.papel==='sacerdote'&&!S.mfa&&!pulou)return telaAtiva();
+  await carrega();S.mfa=a.data.currentLevel==='aal2';
   try{const r=JSON.parse(sessionStorage.getItem('luz-rascunho'));if(r?.me===S.me)S.draft=r.draft}catch{}
   $('ent').hidden=true;$('ent').innerHTML='';$('med').hidden=S.papel!=='medium';$('sac').hidden=S.papel==='medium';draw()}
  catch(e){console.error(e?.code||e?.name||'erro');if(e?.code==='sem_cadastro'){await sb.auth.signOut({scope:'local'});return telaLogin('Este acesso não está mais ativo. Fale com um dos sacerdotes.')}if(e?.code==='sem_sessao')return telaLogin();envio=async()=>abre;porta(`<div><h2>Não foi possível abrir</h2><p class="m">${esc(msgErro(e))}</p></div>${errP}<button class="b p" type="submit">Tentar de novo</button>`)}}
