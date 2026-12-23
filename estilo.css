@@ -87,6 +87,11 @@ nav{overflow-y:auto;scrollbar-width:none;flex-direction:column;gap:4px;backgroun
 @container(max-width:779px){.mr .sg{display:none}.ln2{display:grid;gap:10px}.fcal{order:2}}
 nav .lema{display:none;color:#f3d08b;font:400 13px/1.3 Marcellus,Georgia,serif;text-align:center;margin:0 0 18px}
 #vcel u{text-decoration:none}
+.mq{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding-top:14px;border-top:1px solid var(--line)}.mq[hidden]{display:none}
+.rsp{border-left:3px solid var(--line);padding-left:14px;display:grid;gap:4px}
+@container(max-width:639px){nav .mais .bd{position:static;margin-left:auto}}
+.at{align-items:center}.at .qt{font-size:28px;min-width:30px;text-align:right}.at .qt.z{color:var(--mut);opacity:.55}.tl.wt{background:var(--wtb);color:var(--wt)}.tl.no{color:var(--no)}
+@container(min-width:900px){.two.a.ini{grid-template-columns:repeat(2,minmax(0,1fr))}.ini>:first-child{grid-column:1/-1}.ini .hero{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px 40px;align-items:center;padding:28px}.ini .hero>.r{grid-column:1/-1}.ini .hero>.r .b{flex:none;padding:0 28px}}
 @media(max-width:600px){main{padding:0;background:none}.app{height:auto;overflow:visible;min-height:100vh}.fone,.pc{border:0;border-radius:0;box-shadow:none;max-width:none}.st{display:none}.ui{height:auto;min-height:100vh}.sc{overflow:visible}nav{position:sticky;bottom:0;z-index:4}#msg{bottom:96px}#vpc,#vcel u{display:none}.demo label,.demo .seg{flex:1 1 40%}.demo select{max-width:none}.demo .seg{flex-basis:100%}.seg button{flex:1;padding:0 8px}}
 /* sistema em uso: tela cheia, sem a moldura da demonstração */
 body{background:var(--bg)}.ocup .sc{opacity:.75;transition:opacity .3s .25s}.ocup{cursor:progress}
