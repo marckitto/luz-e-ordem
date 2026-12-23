@@ -99,3 +99,7 @@ body{background:var(--bg)}.ocup .sc{opacity:.75;transition:opacity .3s .25s}.ocu
 #ent .ui{display:block;height:auto;min-height:100vh}.qr{width:236px;height:236px}
 .hero>svg.rg{right:-156px;top:-150px}
 @media(min-width:601px){#ent .sc{padding-block:6vh}}
+
+.rsp{border-left:3px solid var(--line);padding-left:14px;display:grid;gap:4px}
+.pb .tx,.li .tx,.rsp .tx{overflow-wrap:anywhere}
+nav .mais .bd{position:static;margin-left:auto}
